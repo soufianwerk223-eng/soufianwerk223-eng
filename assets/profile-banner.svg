@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="312" viewBox="0 0 1160 312" role="img" aria-labelledby="title description">
+  <title id="title">Soufian Aoulad Sellam</title>
+  <desc id="description">Een donkerblauwe banner met oranje meetpunten van een hand en een getekende lijn.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#111b2b"/><stop offset="1" stop-color="#151b29"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#3b4d62" stroke-width="1"/></pattern>
+    <linearGradient id="ink" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#ff9953"/><stop offset="1" stop-color="#ffd494"/></linearGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="1158" height="310" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path d="M0 0h1160v312H0z" fill="url(#background)"/>
+    <path d="M683 0h477v312H683z" fill="#192435"/>
+    <path d="M683 0h477v312H683z" fill="url(#grid)" opacity=".34"/>
+    <path d="M683 1v310M46 239h586" fill="none" stroke="#35465b"/>
+    <path d="M693 24h18m-18 0v18m438-18h-18m18 0v18m0 246h-18m18 0v-18" fill="none" stroke="#728398" stroke-width="1.5"/>
+    <g font-family="ui-monospace, Consolas, monospace">
+      <text x="46" y="66" fill="#ffb57d" font-size="17" letter-spacing="3">SOFTWARE DEVELOPER IN OPLEIDING</text>
+      <text x="46" y="270" fill="#a5b4c6" font-size="15" letter-spacing="2">PHP / LARAVEL</text>
+      <text x="235" y="270" fill="#a5b4c6" font-size="15" letter-spacing="2">JAVASCRIPT</text>
+      <text x="390" y="270" fill="#a5b4c6" font-size="15" letter-spacing="2">C# / UNITY</text>
+      <text x="714" y="277" fill="#c6d1de" font-size="14" letter-spacing="2">01 / VAN GEBAAR NAAR LIJN</text>
+    </g>
+    <g font-family="Inter, Segoe UI, Arial, sans-serif" font-weight="700" fill="#f3f5f7">
+      <text x="42" y="140" font-size="66" letter-spacing="-2">Soufian</text>
+      <text x="43" y="207" font-size="62" letter-spacing="-2">Aoulad Sellam</text>
+    </g>
+    <g fill="none" stroke="#8f9db0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m861 235-41-42-32-14-20-17-12-19m105 92-7-74 17-28 25-18 23-5m-65 51 35 6 54 29-8 39-74 0m28-68 20-30 20-17 26-9m-29 66 29-18 27-9 24 6m-61 40 29-6 28 2 17 10"/>
+    </g>
+    <g fill="#aebdcb" stroke="#192435" stroke-width="3">
+      <circle cx="861" cy="235" r="6"/><circle cx="820" cy="193" r="5"/><circle cx="788" cy="179" r="5"/><circle cx="768" cy="162" r="5"/><circle cx="756" cy="143" r="5"/>
+      <circle cx="854" cy="161" r="6"/><circle cx="871" cy="133" r="5"/><circle cx="896" cy="115" r="5"/>
+      <circle cx="889" cy="167" r="6"/><circle cx="909" cy="137" r="5"/><circle cx="929" cy="120" r="5"/><circle cx="955" cy="111" r="5"/>
+      <circle cx="926" cy="177" r="6"/><circle cx="955" cy="159" r="5"/><circle cx="982" cy="150" r="5"/><circle cx="1006" cy="156" r="5"/>
+      <circle cx="943" cy="196" r="6"/><circle cx="972" cy="190" r="5"/><circle cx="1000" cy="192" r="5"/><circle cx="1017" cy="202" r="5"/>
+    </g>
+    <path d="M919 110C946 65 975 57 998 74S1042 107 1094 55" fill="none" stroke="url(#ink)" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="919" cy="110" r="11" fill="none" stroke="#ffad70" opacity=".55"/>
+    <circle cx="919" cy="110" r="5" fill="#ffd29d"/>
+    <circle cx="1094" cy="55" r="4" fill="#ffd29d"/>
+  </g>
+  <rect x="1" y="1" width="1158" height="310" rx="20" fill="none" stroke="#35465b"/>
+</svg>
