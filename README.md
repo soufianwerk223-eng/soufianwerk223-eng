@@ -1,26 +1,26 @@
-# Soufian Aoulad Sellam
+![Soufian Aoulad Sellam, software developer in opleiding](./assets/profile-banner.svg)
 
-Ik studeer Software Developer. Ik bouw webapps met PHP en Laravel en werk aan eigen projecten met JavaScript en C#. Hieronder staan drie projecten die je zelf kunt proberen of in de code kunt bekijken.
+Ik bouw webapps met PHP en Laravel. Buiten mijn opleiding maak ik projecten met handtracking en schrijf ik spellogica in C#.
 
 ## Projecten
 
 ### [Luchtinkt](https://github.com/soufianwerk223-eng/luchtinkt)
 
-Teken in je browser met je webcam. Knijp je duim en wijsvinger samen om een stip te zetten, en beweeg je hand om een lijn te trekken. Je kunt je tekening als PNG opslaan of zonder camera met je muis tekenen.
+Teken voor je webcam door je duim en wijsvinger te knijpen. Je eerste stip blijft staan tot je bewust beweegt, zodat je hand niet meteen een bibberige lijn trekt. Je kunt ook met de muis tekenen en je blad als PNG opslaan.
 
-**In de code:** [de penbesturing](https://github.com/soufianwerk223-eng/luchtinkt/blob/main/app/knijpen.mjs), van het herkennen van de knijpbeweging tot het dempen van kleine trillingen.
+[Bekijk hoe de pen reageert](https://github.com/soufianwerk223-eng/luchtinkt/blob/main/app/knijpen.mjs)
 
 ### [Robot Hand](https://github.com/soufianwerk223-eng/kinetic-hand)
 
-Bestuur een digitale robothand met je webcam of met schuifjes. De simulatie gebruikt vijf servo's, één per vinger, en houdt rekening met hoe ver en hoe snel elke vinger kan bewegen.
+Bestuur een digitale robothand met je webcam of met schuifjes. Elke vinger heeft één nagebootste servo en trekdraad. De gewrichten buigen samen, net als bij het soort hand dat ik later fysiek wil testen.
 
-**In de code:** [de servobesturing](https://github.com/soufianwerk223-eng/kinetic-hand/blob/main/app/servos.mjs). Mijn volgende stap is om de besturing te testen op een echte Arduino-hand.
+[Bekijk de servobesturing](https://github.com/soufianwerk223-eng/kinetic-hand/blob/main/app/servos.mjs)
 
 ### [Completely Regular Chess Engine](https://github.com/soufianwerk223-eng/completely-regular-chess-engine)
 
-De schaakregels en computertegenstander uit mijn Unity-project, apart geschreven in C#. Je kunt de 17 controles draaien zonder Unity te installeren.
+De spelregels en computertegenstander uit mijn Unity-schaakproject. Je kunt de 17 controles draaien zonder Unity. Eén test laat zien waarom en passant niet mag als je daarmee je eigen koning schaak zet.
 
-**In de code:** [de schaaktests](https://github.com/soufianwerk223-eng/completely-regular-chess-engine/blob/main/tests/Rules/Program.cs), waaronder een en-passantzet die niet mag omdat je eigen koning daarna schaak staat.
+[Bekijk de schaaktests](https://github.com/soufianwerk223-eng/completely-regular-chess-engine/blob/main/tests/Rules/Program.cs)
 
 ## Contact
 
