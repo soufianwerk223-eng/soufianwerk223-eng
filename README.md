@@ -1,4 +1,4 @@
-<p align="center"><a href="https://aftermath.site/the-climber-shin-ichi-sakamoto-seinen-sports-manga-climbing/"><img src="./assets/mori-at-sunset-ice.jpg" width="765" alt="Mori Buntarō bij zonsondergang, uit The Climber"></a></p>
+<p align="center"><a href="https://aftermath.site/the-climber-shin-ichi-sakamoto-seinen-sports-manga-climbing/"><img src="https://aftermath.site/content/images/2026/01/climber-4-2.png" width="765" alt="Mori Buntarō bij zonsondergang, uit The Climber"></a></p>
 
 ## Projecten
 
