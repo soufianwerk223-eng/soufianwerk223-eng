@@ -10,15 +10,11 @@ Knijp je duim en wijsvinger samen voor de webcam. Je zet eerst een stip. De pen 
 
 Je kunt ook met de muis tekenen en je tekening opslaan als PNG.
 
-[Bekijk hoe de pen reageert](https://github.com/soufianwerk223-eng/hand-painting/blob/main/app/knijpen.mjs)
-
 #### [Robot Hand](https://github.com/soufianwerk223-eng/kinetic-hand)
 
 Buig een vinger voor de webcam en de robothand op je scherm doet hetzelfde. Je kunt ook de schuifjes gebruiken.
 
 Voor elke vinger heb ik één servo en een trekdraad nagebootst. Als de servo aan de draad trekt, buigen de gewrichten samen. Die constructie wil ik later ook in het echt testen.
-
-[Bekijk de servobesturing](https://github.com/soufianwerk223-eng/kinetic-hand/blob/main/app/servos.mjs)
 
 ### Games
 
@@ -27,8 +23,6 @@ Voor elke vinger heb ik één servo en een trekdraad nagebootst. Als de servo aa
 Voor mijn schaakspel in Unity heb ik de spelregels en een computertegenstander in C# geschreven. Hier kun je zien hoe de computer zijn zetten kiest.
 
 De 17 tests werken zonder Unity. Eén daarvan laat zien waarom je een pion soms niet en passant mag slaan. Je zou daarmee je eigen koning schaak zetten.
-
-[Bekijk de schaaktests](https://github.com/soufianwerk223-eng/completely-regular-chess-engine/blob/main/tests/Rules/Program.cs)
 
 #### Spider Hand Tracking
 
