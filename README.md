@@ -30,6 +30,10 @@ De 17 tests werken zonder Unity. Eén daarvan laat zien waarom je een pion soms 
 
 [Bekijk de schaaktests](https://github.com/soufianwerk223-eng/completely-regular-chess-engine/blob/main/tests/Rules/Program.cs)
 
+#### Spider Hand Tracking
+
+Een VR-prototype voor de Quest 3S. Met je eigen handen schiet je webben, slinger je tussen gebouwen en klim je met je handpalmen. Je speelt zonder controllers. De repository is voorlopig privé.
+
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/soufian-aoulad-sellam-77b922327)
