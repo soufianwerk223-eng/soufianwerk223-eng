@@ -4,19 +4,23 @@ Met Hand Painting teken je voor je webcam. Met Robot Hand bestuur je een digital
 
 ## Projecten
 
-### [Hand Painting](https://github.com/soufianwerk223-eng/luchtinkt)
+### Handtracking
+
+#### [Hand Painting](https://github.com/soufianwerk223-eng/hand-painting)
 
 Teken voor je webcam door je duim en wijsvinger te knijpen. Je eerste stip blijft staan tot je bewust beweegt, zodat je hand niet meteen een bibberige lijn trekt. Je kunt ook met de muis tekenen en je blad als PNG opslaan.
 
-[Bekijk hoe de pen reageert](https://github.com/soufianwerk223-eng/luchtinkt/blob/main/app/knijpen.mjs)
+[Bekijk hoe de pen reageert](https://github.com/soufianwerk223-eng/hand-painting/blob/main/app/knijpen.mjs)
 
-### [Robot Hand](https://github.com/soufianwerk223-eng/kinetic-hand)
+#### [Robot Hand](https://github.com/soufianwerk223-eng/kinetic-hand)
 
 Bestuur een digitale robothand met je webcam of met schuifjes. Elke vinger heeft één nagebootste servo en trekdraad. De gewrichten buigen samen, net als bij het soort hand dat ik later fysiek wil testen.
 
 [Bekijk de servobesturing](https://github.com/soufianwerk223-eng/kinetic-hand/blob/main/app/servos.mjs)
 
-### [Completely Regular Chess Engine](https://github.com/soufianwerk223-eng/completely-regular-chess-engine)
+### Games
+
+#### [Completely Regular Chess Engine](https://github.com/soufianwerk223-eng/completely-regular-chess-engine)
 
 De spelregels en computertegenstander uit mijn Unity-schaakproject. Je kunt de 17 controles draaien zonder Unity. Eén test laat zien waarom en passant niet mag als je daarmee je eigen koning schaak zet.
 
