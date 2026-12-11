@@ -1,8 +1,8 @@
-Met Luchtinkt teken je voor je webcam. Met Robot Hand bestuur je een digitale hand. Voor mijn schaakproject bouwde ik een tegenstander die zelf zetten kiest. Hieronder kun je zien hoe elk project werkt.
+Met Hand Painting teken je voor je webcam. Met Robot Hand bestuur je een digitale hand. Voor mijn schaakproject bouwde ik een tegenstander die zelf zetten kiest. Hieronder kun je zien hoe elk project werkt.
 
 ## Projecten
 
-### [Luchtinkt](https://github.com/soufianwerk223-eng/luchtinkt)
+### [Hand Painting](https://github.com/soufianwerk223-eng/luchtinkt)
 
 Teken voor je webcam door je duim en wijsvinger te knijpen. Je eerste stip blijft staan tot je bewust beweegt, zodat je hand niet meteen een bibberige lijn trekt. Je kunt ook met de muis tekenen en je blad als PNG opslaan.
 
