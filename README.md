@@ -1,20 +1,22 @@
 [![Mori Buntarō op een besneeuwde bergtop, uit The Climber](https://aftermath.site/content/images/2026/01/climber-4-2.png)](https://aftermath.site/the-climber-shin-ichi-sakamoto-seinen-sports-manga-climbing/)
 
-Met Hand Painting teken je voor je webcam. Met Robot Hand bestuur je een digitale hand. Voor mijn schaakproject bouwde ik een tegenstander die zelf zetten kiest. Hieronder kun je zien hoe elk project werkt.
-
 ## Projecten
 
 ### Handtracking
 
 #### [Hand Painting](https://github.com/soufianwerk223-eng/hand-painting)
 
-Teken voor je webcam door je duim en wijsvinger te knijpen. Je eerste stip blijft staan tot je bewust beweegt, zodat je hand niet meteen een bibberige lijn trekt. Je kunt ook met de muis tekenen en je blad als PNG opslaan.
+Knijp je duim en wijsvinger samen voor de webcam. Je zet eerst een stip. De pen trekt pas een lijn als je je hand bewust beweegt, zodat een kleine trilling bij het knijpen geen krabbel op je blad achterlaat.
+
+Je kunt ook met de muis tekenen en je tekening opslaan als PNG.
 
 [Bekijk hoe de pen reageert](https://github.com/soufianwerk223-eng/hand-painting/blob/main/app/knijpen.mjs)
 
 #### [Robot Hand](https://github.com/soufianwerk223-eng/kinetic-hand)
 
-Bestuur een digitale robothand met je webcam of met schuifjes. Elke vinger heeft één nagebootste servo en trekdraad. De gewrichten buigen samen, net als bij het soort hand dat ik later fysiek wil testen.
+Buig een vinger voor de webcam en de robothand op je scherm doet hetzelfde. Je kunt ook de schuifjes gebruiken.
+
+Voor elke vinger heb ik één servo en een trekdraad nagebootst. Als de servo aan de draad trekt, buigen de gewrichten samen. Die constructie wil ik later ook in het echt testen.
 
 [Bekijk de servobesturing](https://github.com/soufianwerk223-eng/kinetic-hand/blob/main/app/servos.mjs)
 
@@ -22,7 +24,9 @@ Bestuur een digitale robothand met je webcam of met schuifjes. Elke vinger heeft
 
 #### [Completely Regular Chess Engine](https://github.com/soufianwerk223-eng/completely-regular-chess-engine)
 
-De spelregels en computertegenstander uit mijn Unity-schaakproject. Je kunt de 17 controles draaien zonder Unity. Eén test laat zien waarom en passant niet mag als je daarmee je eigen koning schaak zet.
+Voor mijn schaakspel in Unity heb ik de spelregels en een computertegenstander in C# geschreven. Hier kun je zien hoe de computer zijn zetten kiest.
+
+De 17 tests werken zonder Unity. Eén daarvan laat zien waarom je een pion soms niet en passant mag slaan. Je zou daarmee je eigen koning schaak zetten.
 
 [Bekijk de schaaktests](https://github.com/soufianwerk223-eng/completely-regular-chess-engine/blob/main/tests/Rules/Program.cs)
 
