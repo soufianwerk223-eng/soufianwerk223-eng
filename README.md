@@ -1,3 +1,5 @@
+![Een eenzame klimmer op een steile bergwand, geïnspireerd op The Climber](./assets/the-climber-banner.svg)
+
 Met Hand Painting teken je voor je webcam. Met Robot Hand bestuur je een digitale hand. Voor mijn schaakproject bouwde ik een tegenstander die zelf zetten kiest. Hieronder kun je zien hoe elk project werkt.
 
 ## Projecten
