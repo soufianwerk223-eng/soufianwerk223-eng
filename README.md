@@ -1,4 +1,4 @@
-[![Mori Buntarō op een besneeuwde bergtop, uit The Climber](https://aftermath.site/content/images/2026/01/climber-4-2.png)](https://aftermath.site/the-climber-shin-ichi-sakamoto-seinen-sports-manga-climbing/)
+<p align="center"><a href="https://aftermath.site/the-climber-shin-ichi-sakamoto-seinen-sports-manga-climbing/"><img src="./assets/mori-at-sunset.jpg" width="640" alt="Mori Buntarō bij zonsondergang, uit The Climber"></a></p>
 
 ## Projecten
 
@@ -26,7 +26,7 @@ De 17 tests werken zonder Unity. Eén daarvan laat zien waarom je een pion soms 
 
 #### [Spider Hand Tracking](https://github.com/soufianwerk223-eng/spider-hand-tracking)
 
-Een VR-prototype voor de Quest 3S. Met je eigen handen schiet je webben, slinger je tussen gebouwen en klim je met je handpalmen. Je speelt zonder controllers. De repository is voorlopig privé.
+Een VR-prototype voor de Quest 3S. Met je eigen handen schiet je webben, slinger je tussen gebouwen en klim je met je handpalmen. Je speelt zonder controllers.
 
 ## Contact
 
