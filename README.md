@@ -1,4 +1,4 @@
-![Een eenzame klimmer op een steile bergwand, geïnspireerd op The Climber](./assets/the-climber-banner.svg)
+[![Mori Buntarō op een besneeuwde bergtop, uit The Climber](https://aftermath.site/content/images/2026/01/climber-4-2.png)](https://aftermath.site/the-climber-shin-ichi-sakamoto-seinen-sports-manga-climbing/)
 
 Met Hand Painting teken je voor je webcam. Met Robot Hand bestuur je een digitale hand. Voor mijn schaakproject bouwde ik een tegenstander die zelf zetten kiest. Hieronder kun je zien hoe elk project werkt.
 
