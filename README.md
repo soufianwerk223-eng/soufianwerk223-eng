@@ -1,4 +1,4 @@
-Ik bouw webapps met PHP en Laravel. Buiten mijn opleiding maak ik projecten met handtracking en schrijf ik spellogica in C#.
+Met Luchtinkt teken je voor je webcam. Met Robot Hand bestuur je een digitale hand. Voor mijn schaakproject bouwde ik een tegenstander die zelf zetten kiest. Hieronder kun je zien hoe elk project werkt.
 
 ## Projecten
 
