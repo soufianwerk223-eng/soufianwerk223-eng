@@ -1,5 +1,3 @@
-![Soufian Aoulad Sellam, software developer in opleiding](./assets/profile-banner.svg)
-
 Ik bouw webapps met PHP en Laravel. Buiten mijn opleiding maak ik projecten met handtracking en schrijf ik spellogica in C#.
 
 ## Projecten
