@@ -24,7 +24,7 @@ Voor mijn schaakspel in Unity heb ik de spelregels en een computertegenstander i
 
 De 17 tests werken zonder Unity. Eén daarvan laat zien waarom je een pion soms niet en passant mag slaan. Je zou daarmee je eigen koning schaak zetten.
 
-#### Spider Hand Tracking
+#### [Spider Hand Tracking](https://github.com/soufianwerk223-eng/spider-hand-tracking)
 
 Een VR-prototype voor de Quest 3S. Met je eigen handen schiet je webben, slinger je tussen gebouwen en klim je met je handpalmen. Je speelt zonder controllers. De repository is voorlopig privé.
 
